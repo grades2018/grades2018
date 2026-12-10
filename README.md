@@ -8,6 +8,7 @@ Open-source tools and curated lists for authors. This account is maintained by t
 - [book-page-count-estimator](https://github.com/grades2018/book-page-count-estimator) - a browser calculator that turns a word count into an estimated paperback page count, KDP spine width and full cover wrap size ([live tool](https://grades2018.github.io/book-page-count-estimator/)).
 - [kdp-print-cost-calculator](https://github.com/grades2018/kdp-print-cost-calculator) - a browser calculator for Amazon KDP paperback printing cost, royalty per sale and minimum list price by marketplace, ink and trim ([live tool](https://grades2018.github.io/kdp-print-cost-calculator/)).
 - [chapter-length-balance-checker](https://github.com/grades2018/chapter-length-balance-checker) - a browser tool that counts words per chapter, draws a bar chart and flags chapters that run long or short ([live tool](https://grades2018.github.io/chapter-length-balance-checker/)).
+- [kdp-metadata-checker](https://github.com/grades2018/kdp-metadata-checker) - a browser tool and CLI that checks a KDP title, subtitle, 7 keyword boxes and HTML description against KDP's published metadata rules ([live tool](https://grades2018.github.io/kdp-metadata-checker/)).
 
 ## Awesome lists
 
