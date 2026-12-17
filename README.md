@@ -25,5 +25,8 @@ Open-source tools and curated lists for authors. This account is maintained by t
 - [awesome-ai-graded-readers](https://github.com/grades2018/awesome-ai-graded-readers) - AI tools and resources for graded readers at a learner's language level
 - [awesome-markdown-to-book](https://github.com/grades2018/awesome-markdown-to-book) - tools for turning a Markdown manuscript into EPUB, print PDF, or a web book
 - [awesome-ai-study-guides](https://github.com/grades2018/awesome-ai-study-guides) - turning course notes, lectures and readings into study guides and revision handbooks
+- [awesome-book-trailer-tools](https://github.com/grades2018/awesome-book-trailer-tools) - book trailers, BookTok and Reels clips, and short promo videos for authors
+- [awesome-ki-buch-schreiben](https://github.com/grades2018/awesome-ki-buch-schreiben) - AI drafting tools, writing apps and self-publishing services for writing a book in German (German)
+- [awesome-ai-audiobook-tools](https://github.com/grades2018/awesome-ai-audiobook-tools) - AI narration, retailer auto-narration programs, open-source ebook-to-audiobook converters and audio production tools
 
 Corrections, missing tools and issue reports are welcome in each repository.
